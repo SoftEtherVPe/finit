@@ -1,4 +1,4 @@
-# Genesis
+# finit
 Godot 4.2 integration of FMOD. Not feature-complete yet.
 
 This branch targets the latest stable Godot release (4.2.x) and FMOD 2.02.
